@@ -4,4 +4,5 @@
 [aoe3.xyz](https://www.aoe3.xyz)
 
 联系我们：
-kf100861@outlook.com
+
+kf100861#outlook.com
